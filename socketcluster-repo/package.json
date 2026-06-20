@@ -17,7 +17,7 @@
     "serve-static": "^1.13.2",
     "socketcluster-client": "^18.1.2",
     "socketcluster-server": "^18.1.2",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.0"
   },
   "keywords": [
     "websocket",
